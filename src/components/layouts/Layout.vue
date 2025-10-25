@@ -1,0 +1,59 @@
+<script setup>
+</script>
+
+<template>
+    <header>
+        <h1 class="text-gradient"> iFIT</h1>
+    </header>
+    <main>
+       <slot/> 
+    </main>
+    <footer>
+        <small>Created By</small>
+        <a href="https://github.com/JustRhidwan" target="_blank">
+            <img src="https://media.licdn.com/dms/image/v2/D4E03AQFpaMQktiPyxA/profile-displayphoto-crop_800_800/B4EZnmWhvYHMAI-/0/1760506292913?e=1762992000&v=beta&t=IDQ2vU1jXslw3cfOg0FM5CDGpDBp0vPjrcP6DsrIazo"  alt="PFP"/>
+            <p>JustRhidwan</p>
+            <i class="fa-brands fa-github"></i>
+        </a>
+    </footer>    
+ </template>
+
+<style scoped>
+    header, footer, main {
+        padding: 0.5rem;
+        width: 100%;
+        max-width: 740px;
+        margin: 0 auto;
+
+    }
+
+    footer {
+        
+        display:flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        align-items: center;
+        padding: 2rem 0;
+        padding-bottom: 4rem;
+    }
+    footer a {
+        display:flex;
+        align-items: center;
+        gap:0.5rem;
+        padding:0.3rem;
+        padding-right: 0.5rem;
+        background: var(--background-muted);
+        border-radius: 4rem;
+        border: 1px solid transparent;
+        transition: 200ms;
+        text-decoration: none;
+    }
+    footer a:hover {
+        border-color: var(--color-link);
+    }
+    footer a img {
+        max-width: 30px;
+        aspect-ratio: 1/1 ;
+        border-radius:100%;
+    }
+</style>
